@@ -30,7 +30,7 @@
 
 - [x] PO identificado y contactado (correo a profesor con datos del PO)
 - [x] Alcance MVP acordado en Kickoff (ACTA-001)
-- [ ] Documento de acuerdo/MOU firmado (pendiente carga en `docs/acuerdos/`)
+- [ ] Documento de acuerdo/MOU firmado (pendiente carga en `documentacion/acuerdos/`)
 - [ ] Aceptación formal de mockups (pendiente sesión)
 
 ## Anexos

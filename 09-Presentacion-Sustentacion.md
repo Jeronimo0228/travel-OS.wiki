@@ -47,7 +47,7 @@ Formato sugerido: **pitch 8–12 min** + Q&A.
 
 ## Archivos
 
-Colocar el deck exportado en `docs/presentacion/` (PDF/PPTX).
+Colocar el deck exportado en `documentacion/presentacion/` (PDF/PPTX).
 
 ## Notas de evaluación
 
