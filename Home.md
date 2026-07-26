@@ -9,8 +9,8 @@ Esta Wiki es el canal de entrega de artefactos al Product Owner (cliente) y al p
 | Repo | [https://github.com/Jeronimo0228/travel-OS](https://github.com/Jeronimo0228/travel-OS) |
 | Issues / Backlog | [https://github.com/Jeronimo0228/travel-OS/issues](https://github.com/Jeronimo0228/travel-OS/issues) |
 | Milestones | [https://github.com/Jeronimo0228/travel-OS/milestones](https://github.com/Jeronimo0228/travel-OS/milestones) |
-| Mockups (screenshots) | [https://github.com/Jeronimo0228/travel-OS/tree/main/docs/mockups/screenshots](https://github.com/Jeronimo0228/travel-OS/tree/main/docs/mockups/screenshots) |
-| Actas | [https://github.com/Jeronimo0228/travel-OS/tree/main/docs/ceremonias](https://github.com/Jeronimo0228/travel-OS/tree/main/docs/ceremonias) |
+| Mockups (screenshots) | [https://github.com/Jeronimo0228/travel-OS/tree/main/documentacion/mockups/screenshots](https://github.com/Jeronimo0228/travel-OS/tree/main/documentacion/mockups/screenshots) |
+| Actas | [https://github.com/Jeronimo0228/travel-OS/tree/main/documentacion/ceremonias](https://github.com/Jeronimo0228/travel-OS/tree/main/documentacion/ceremonias) |
 
 ## Sprint 0 — Definición del Producto ✅
 
