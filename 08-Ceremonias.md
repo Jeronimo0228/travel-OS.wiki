@@ -4,7 +4,7 @@ Repositorio de ceremonias del equipo (requisito de rúbrica).
 
 ## Plantilla
 
-- [`documentacion/ceremonias/_PLANTILLA-ACTA.md`](https://github.com/Jeronimo0228/travel-OS/blob/main/documentacion/ceremonias/_PLANTILLA-ACTA.md)
+- [`documentacion/ceremonias/PLANTILLA-ACTA.md`](https://github.com/Jeronimo0228/travel-OS/blob/main/documentacion/ceremonias/PLANTILLA-ACTA.md)
 
 ## Actas Sprint 0
 

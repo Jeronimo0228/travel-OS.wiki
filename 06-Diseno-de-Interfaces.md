@@ -15,12 +15,12 @@ Este prototipo permite pruebas de aceptación tempranas con el PO y será la bas
 
 | Pantalla | Archivo |
 |---|---|
-| Panel de Control / Inteligencia | [`docs/mockups/screenshots/index.png`](https://raw.githubusercontent.com/Jeronimo0228/travel-OS/main/documentacion/mockups/screenshots/index.png) |
-| CRM Inteligente | [`docs/mockups/screenshots/crm.png`](https://raw.githubusercontent.com/Jeronimo0228/travel-OS/main/documentacion/mockups/screenshots/crm.png) |
-| Cotizador IA | [`docs/mockups/screenshots/cotizador.png`](https://raw.githubusercontent.com/Jeronimo0228/travel-OS/main/documentacion/mockups/screenshots/cotizador.png) |
-| Constructor de Itinerario | [`docs/mockups/screenshots/itinerario.png`](https://raw.githubusercontent.com/Jeronimo0228/travel-OS/main/documentacion/mockups/screenshots/itinerario.png) |
-| Centro de Agentes | [`docs/mockups/screenshots/agentes.png`](https://raw.githubusercontent.com/Jeronimo0228/travel-OS/main/documentacion/mockups/screenshots/agentes.png) |
-| Agents (EN) | [`docs/mockups/screenshots/agentes-en.png`](https://raw.githubusercontent.com/Jeronimo0228/travel-OS/main/documentacion/mockups/screenshots/agentes-en.png) |
+| Panel de Control / Inteligencia | [`documentacion/mockups/screenshots/index.png`](https://raw.githubusercontent.com/Jeronimo0228/travel-OS/main/documentacion/mockups/screenshots/index.png) |
+| CRM Inteligente | [`documentacion/mockups/screenshots/crm.png`](https://raw.githubusercontent.com/Jeronimo0228/travel-OS/main/documentacion/mockups/screenshots/crm.png) |
+| Cotizador IA | [`documentacion/mockups/screenshots/cotizador.png`](https://raw.githubusercontent.com/Jeronimo0228/travel-OS/main/documentacion/mockups/screenshots/cotizador.png) |
+| Constructor de Itinerario | [`documentacion/mockups/screenshots/itinerario.png`](https://raw.githubusercontent.com/Jeronimo0228/travel-OS/main/documentacion/mockups/screenshots/itinerario.png) |
+| Centro de Agentes | [`documentacion/mockups/screenshots/agentes.png`](https://raw.githubusercontent.com/Jeronimo0228/travel-OS/main/documentacion/mockups/screenshots/agentes.png) |
+| Agents (EN) | [`documentacion/mockups/screenshots/agentes-en.png`](https://raw.githubusercontent.com/Jeronimo0228/travel-OS/main/documentacion/mockups/screenshots/agentes-en.png) |
 
 ### Vista embebida (Panel)
 
