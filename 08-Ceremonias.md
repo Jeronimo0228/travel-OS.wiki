@@ -4,7 +4,7 @@ Repositorio de ceremonias del equipo (requisito de rúbrica).
 
 ## Plantilla
 
-- [`docs/ceremonias/_PLANTILLA-ACTA.md`](https://github.com/Jeronimo0228/travel-OS/blob/main/documentacion/ceremonias/_PLANTILLA-ACTA.md)
+- [`documentacion/ceremonias/_PLANTILLA-ACTA.md`](https://github.com/Jeronimo0228/travel-OS/blob/main/documentacion/ceremonias/_PLANTILLA-ACTA.md)
 
 ## Actas Sprint 0
 
@@ -18,8 +18,8 @@ Repositorio de ceremonias del equipo (requisito de rúbrica).
 Cargar en:
 
 ```
-docs/ceremonias/evidencias/ACTA-001/
-docs/ceremonias/evidencias/ACTA-002/
+documentacion/ceremonias/evidencias/ACTA-001/
+documentacion/ceremonias/evidencias/ACTA-002/
 ```
 
 Cada acta deja la **sección 8** libre específicamente para estas evidencias.
