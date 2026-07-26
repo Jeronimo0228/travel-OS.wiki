@@ -29,11 +29,11 @@
 ## Estado de formalización
 
 - [x] PO identificado y contactado (correo a profesor con datos del PO)
-- [x] Alcance MVP acordado en Kickoff (ACTA-001)
-- [ ] Documento de acuerdo/MOU firmado (pendiente carga en `documentacion/acuerdos/`)
+- [x] Alcance MVP acordado en Kickoff (MINUTES-001)
+- [ ] Documento de acuerdo/MOU firmado (pendiente carga en `documentation/acuerdos/`)
 - [ ] Aceptación formal de mockups (pendiente sesión)
 
 ## Anexos
 
 - Correo/mensaje de designación del PO (evidencia del equipo)
-- Actas ACTA-001 / ACTA-002
+- Actas MINUTES-001 / MINUTES-002

@@ -143,7 +143,7 @@ flowchart TD
 
 **Participantes:** equipo completo Grupo 2 + Juan Manuel Restrepo Molina (PO).  
 **Cuándo:** Kickoff 22-jul-2026; Planning 24-jul-2026.  
-**Evidencias:** ver [Ceremonias](08-Ceremonias) y `documentacion/elicitation/`.
+**Evidencias:** ver [Ceremonias](08-Ceremonias) y `documentation/elicitation/`.
 
 **RF principales (MVP)**
 

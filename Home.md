@@ -9,8 +9,8 @@ Esta Wiki es el canal de entrega de artefactos al Product Owner (cliente) y al p
 | Repo | [https://github.com/Jeronimo0228/travel-OS](https://github.com/Jeronimo0228/travel-OS) |
 | Issues / Backlog | [https://github.com/Jeronimo0228/travel-OS/issues](https://github.com/Jeronimo0228/travel-OS/issues) |
 | Milestones | [https://github.com/Jeronimo0228/travel-OS/milestones](https://github.com/Jeronimo0228/travel-OS/milestones) |
-| Mockups (screenshots) | [https://github.com/Jeronimo0228/travel-OS/tree/main/documentacion/mockups/screenshots](https://github.com/Jeronimo0228/travel-OS/tree/main/documentacion/mockups/screenshots) |
-| Actas | [https://github.com/Jeronimo0228/travel-OS/tree/main/documentacion/ceremonias](https://github.com/Jeronimo0228/travel-OS/tree/main/documentacion/ceremonias) |
+| Mockups (screenshots) | [https://github.com/Jeronimo0228/travel-OS/tree/main/documentation/mockups/screenshots](https://github.com/Jeronimo0228/travel-OS/tree/main/documentation/mockups/screenshots) |
+| Actas | [https://github.com/Jeronimo0228/travel-OS/tree/main/documentation/ceremonias](https://github.com/Jeronimo0228/travel-OS/tree/main/documentation/ceremonias) |
 
 ## Sprint 0 — Definición del Producto ✅
 
@@ -39,3 +39,7 @@ Esta Wiki es el canal de entrega de artefactos al Product Owner (cliente) y al p
 ## Prototipo UI de referencia
 
 Repositorio externo de mockups interactivos: [nickamam08/TravelOS-AI-Ecosystem](https://github.com/nickamam08/TravelOS-AI-Ecosystem)
+
+## Coding work plans (repo)
+
+Role briefs (English): [documentation/plans](https://github.com/Jeronimo0228/travel-OS/tree/main/documentation/plans) · [TEAM.md](https://github.com/Jeronimo0228/travel-OS/blob/main/TEAM.md)

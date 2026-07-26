@@ -23,7 +23,7 @@ Formato sugerido: **pitch 8–12 min** + Q&A.
 - Priorización de leads, cotización NL, itinerario, portal viajero, KPIs.
 
 ### 5. Prototipos
-- Mostrar pantallas en vivo o screenshots (`documentacion/mockups/screenshots`).
+- Mostrar pantallas en vivo o screenshots (`documentation/mockups/screenshots`).
 - Link prototipo origen / demo local Vite.
 
 ### 6. Competencia y ventaja
@@ -47,7 +47,7 @@ Formato sugerido: **pitch 8–12 min** + Q&A.
 
 ## Archivos
 
-Colocar el deck exportado en `documentacion/presentacion/` (PDF/PPTX).
+Colocar el deck exportado en `documentation/presentacion/` (PDF/PPTX).
 
 ## Notas de evaluación
 

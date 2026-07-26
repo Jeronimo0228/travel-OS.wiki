@@ -4,22 +4,22 @@ Repositorio de ceremonias del equipo (requisito de rúbrica).
 
 ## Plantilla
 
-- [`documentacion/ceremonias/PLANTILLA-ACTA.md`](https://github.com/Jeronimo0228/travel-OS/blob/main/documentacion/ceremonias/PLANTILLA-ACTA.md)
+- [`documentation/ceremonies/MINUTES-TEMPLATE.md`](https://github.com/Jeronimo0228/travel-OS/blob/main/documentation/ceremonies/MINUTES-TEMPLATE.md)
 
 ## Actas Sprint 0
 
 | ID | Ceremonia | Fecha | Acta |
 |---|---|---|---|
-| ACTA-001 | Kickoff con cliente (PO) | 2026-07-22 | [Ver acta](https://github.com/Jeronimo0228/travel-OS/blob/main/documentacion/ceremonias/ACTA-001-Kickoff.md) |
-| ACTA-002 | Sprint Planning (equipo) | 2026-07-24 | [Ver acta](https://github.com/Jeronimo0228/travel-OS/blob/main/documentacion/ceremonias/ACTA-002-Sprint-Planning.md) |
+| MINUTES-001 | Kickoff con cliente (PO) | 2026-07-22 | [Ver acta](https://github.com/Jeronimo0228/travel-OS/blob/main/documentation/ceremonies/MINUTES-001-Kickoff.md) |
+| MINUTES-002 | Sprint Planning (equipo) | 2026-07-24 | [Ver acta](https://github.com/Jeronimo0228/travel-OS/blob/main/documentation/ceremonies/MINUTES-002-Sprint-Planning.md) |
 
 ## Evidencias gráficas
 
 Cargar en:
 
 ```
-documentacion/ceremonias/evidencias/ACTA-001/
-documentacion/ceremonias/evidencias/ACTA-002/
+documentation/ceremonies/evidencias/MINUTES-001/
+documentation/ceremonies/evidencias/MINUTES-002/
 ```
 
 Cada acta deja la **sección 8** libre específicamente para estas evidencias.

@@ -2,7 +2,7 @@
 
 ## Story Mapping
 
-**Herramienta recomendada para tablero visual:** Miro / FigJam (exportar PNG a `documentacion/elicitation/story-map.png`).  
+**Herramienta recomendada para tablero visual:** Miro / FigJam (exportar PNG a `documentation/elicitation/story-map.png`).  
 A continuación el mapa lógico del MVP:
 
 ```mermaid
