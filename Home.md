@@ -47,3 +47,4 @@ Role briefs (English): [documentation/plans](https://github.com/Jeronimo0228/tra
 ## Sprint 0 extras
 
 * [Competitive Analysis (Momento 2)](12-Competitive-Analysis)
+* [User Story Map (Momento 3)](13-User-Story-Map)

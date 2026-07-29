@@ -21,3 +21,4 @@
 - UI base: prototipo Vite existente reutilizable para el frontend.
 
 * [Competitive Analysis — Momento 2 Divergir](12-Competitive-Analysis)
+* [User Story Map (Momento 3)](13-User-Story-Map)
