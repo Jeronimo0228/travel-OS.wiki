@@ -12,3 +12,4 @@
 * [Presentación](09-Presentacion-Sustentacion)
 * [Stack](10-Stack-Tecnologico)
 * [Milestones / MVP](11-Milestones-y-Estado-MVP)
+* [Competitive Analysis](12-Competitive-Analysis)

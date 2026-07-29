@@ -43,3 +43,7 @@ Repositorio externo de mockups interactivos: [nickamam08/TravelOS-AI-Ecosystem](
 ## Coding work plans (repo)
 
 Role briefs (English): [documentation/plans](https://github.com/Jeronimo0228/travel-OS/tree/main/documentation/plans) · [TEAM.md](https://github.com/Jeronimo0228/travel-OS/blob/main/TEAM.md)
+
+## Sprint 0 extras
+
+* [Competitive Analysis (Momento 2)](12-Competitive-Analysis)

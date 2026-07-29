@@ -19,3 +19,5 @@
 - Alcance: **MVP estable** testeable y apto para piloto comercial con agencias.
 - Gestión: GitHub (Wiki en `/wiki`, Issues, Milestones).
 - UI base: prototipo Vite existente reutilizable para el frontend.
+
+* [Competitive Analysis — Momento 2 Divergir](12-Competitive-Analysis)
