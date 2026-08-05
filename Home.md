@@ -22,7 +22,7 @@ Esta Wiki es el canal de entrega de artefactos al Product Owner (cliente) y al p
 | ![Jerónimo](https://raw.githubusercontent.com/Jeronimo0228/travel-OS/main/documentation/team/jeronimo.jpg) | Jerónimo Restrepo Ángel | Scrum Master + DevSecOps |
 | ![Santiago](https://raw.githubusercontent.com/Jeronimo0228/travel-OS/main/documentation/team/santiago.jpg) | Santiago Arboleda Giraldo | Frontend Developer |
 | ![Samuel](https://raw.githubusercontent.com/Jeronimo0228/travel-OS/main/documentation/team/samuel.jpg) | Samuel Madrid Ossa | Backend Developer |
-| | Miguel Mercado Mercado | QA Engineer *(foto pendiente de re-carga)* |
+| ![Miguel](https://raw.githubusercontent.com/Jeronimo0228/travel-OS/main/documentation/team/miguel.jpg) | Miguel Mercado Mercado | QA Engineer |
 | ![Juan José](https://raw.githubusercontent.com/Jeronimo0228/travel-OS/main/documentation/team/juanjose.jpg) | Juan José Palacio Zuluaga | UX/UI Designer |
 
 **PO / Cliente:** Juan Manuel Restrepo Molina — CEO, Punto D' Partida.

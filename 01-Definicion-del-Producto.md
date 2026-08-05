@@ -29,7 +29,7 @@ No es “un CRM”, “un chatbot” o “un cotizador”: es el **centro de ope
 | 1 | Jerónimo Restrepo Ángel | jrestrepoa | jrestrepoa@eafit.edu.co | ![Jerónimo](https://raw.githubusercontent.com/Jeronimo0228/travel-OS/main/documentation/team/jeronimo.jpg) | **Scrum Master + DevSecOps** |
 | 2 | Santiago Arboleda Giraldo | sarboledag | sarboledag@eafit.edu.co | ![Santiago](https://raw.githubusercontent.com/Jeronimo0228/travel-OS/main/documentation/team/santiago.jpg) | **Frontend Developer** |
 | 3 | Samuel Madrid Ossa | smadrido | smadrido@eafit.edu.co | ![Samuel](https://raw.githubusercontent.com/Jeronimo0228/travel-OS/main/documentation/team/samuel.jpg) | **Backend Developer** |
-| 4 | Miguel Mercado Mercado | mamercado | mamercado@eafit.edu.co | *(pendiente re-carga — llegó duplicada)* | **QA Engineer** |
+| 4 | Miguel Mercado Mercado | mamercado | mamercado@eafit.edu.co | ![Miguel](https://raw.githubusercontent.com/Jeronimo0228/travel-OS/main/documentation/team/miguel.jpg) | **QA Engineer** |
 | 5 | Juan José Palacio Zuluaga | jjpalacioz | jjpalacioz@eafit.edu.co | ![Juan José](https://raw.githubusercontent.com/Jeronimo0228/travel-OS/main/documentation/team/juanjose.jpg) | **UX/UI Designer** |
 
 > **Aprobación PO:** la definición de producto, roles, alcance MVP y artefactos de Sprint 0 fueron **aprobados por el Product Owner**.
