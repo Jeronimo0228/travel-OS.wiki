@@ -8,6 +8,14 @@
 | Equipo de desarrollo | Grupo 2 — Proyecto Integrador 2 | EAFIT | Ver tabla de roles en Definición del Producto |
 | Revisor académico | Profesor del curso (PM externo) | EAFIT | Interactiva / Teams |
 
+## Estado general
+
+> **Todo el contenido de producto de Sprint 0 está aprobado por el PO:** definición, arquitectura, mockups/prototipo, backlog (24 HU / 4 épicas), story map, análisis competitivo y alcance MVP.
+
+Pendiente únicamente a nivel de evidencia administrativa:
+1. Evidencias gráficas de meetings (capturas de reuniones).
+2. Firma / escaneo del acta inicial (Kickoff).
+
 ## Acuerdos de producto
 
 1. El producto a construir es **TravelOS AI**, ecosistema SaaS para agencias de viajes.
@@ -24,16 +32,17 @@
 | Cadencia | Kickoff inicial + reviews de sprint + sesión de aceptación de prototipo |
 | Entregables | Solo se revisan artefactos en la herramienta de gestión (Wiki/Issues) |
 | Confidencialidad | No publicar datos reales de viajeros/agencias en el repo público sin anonimizar |
-| Propiedad | Definición comercial/IP a formalizar por escrito con Punto D' Partida (pendiente documento firmado) |
+| Propiedad | Definición comercial/IP a formalizar por escrito con Punto D' Partida (pendiente documento firmado si el profesor lo exige) |
 
 ## Estado de formalización
 
-- [x] PO identificado y contactado (correo a profesor con datos del PO)
+- [x] PO identificado y contactado
 - [x] Alcance MVP acordado en Kickoff (MINUTES-001)
-- [ ] Documento de acuerdo/MOU firmado (pendiente carga en `documentation/acuerdos/`)
-- [ ] Aceptación formal de mockups (pendiente sesión)
+- [x] Definición, arquitectura, mockups y backlog **aprobados por el PO**
+- [ ] Escaneo / firma del acta inicial (Kickoff) — pendiente carga
+- [ ] Evidencias gráficas de meetings — pendiente carga en `documentation/ceremonies/evidence/`
 
 ## Anexos
 
-- Correo/mensaje de designación del PO (evidencia del equipo)
-- Actas MINUTES-001 / MINUTES-002
+- Actas: [MINUTES-001](https://github.com/Jeronimo0228/travel-OS/blob/main/documentation/ceremonies/MINUTES-001-Kickoff.md) · [MINUTES-002](https://github.com/Jeronimo0228/travel-OS/blob/main/documentation/ceremonies/MINUTES-002-Sprint-Planning.md)
+- Carpeta de evidencias: [https://github.com/Jeronimo0228/travel-OS/tree/main/documentation/ceremonies/evidence](https://github.com/Jeronimo0228/travel-OS/tree/main/documentation/ceremonies/evidence)

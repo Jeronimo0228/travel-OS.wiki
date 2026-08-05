@@ -42,13 +42,13 @@ Este prototipo permite pruebas de aceptación tempranas con el PO y será la bas
 
 | ID | Caso | Resultado esperado | Aceptación PO |
 |---|---|---|---|
-| PT-01 | Navegar Panel → ver KPIs e insights | Usuario comprende salud comercial en < 10 s | ⏳ Pendiente firma en sesión |
-| PT-02 | Abrir CRM → identificar lead prioritario del copiloto | Se ve lead sugerido + embudo | ⏳ |
-| PT-03 | Abrir Cotizador → entender flujo NL | Campo de prompt y resultados claros | ⏳ |
-| PT-04 | Abrir Itinerario → revisar días/actividades | Itinerario legible y exportable (UI) | ⏳ |
-| PT-05 | Abrir Centro de Agentes → ver estado agentes | Monitoreo de agentes IA comprensible | ⏳ |
+| PT-01 | Navegar Panel → ver KPIs e insights | Usuario comprende salud comercial en < 10 s | ✅ Aprobado por PO |
+| PT-02 | Abrir CRM → identificar lead prioritario del copiloto | Se ve lead sugerido + embudo | ✅ Aprobado por PO |
+| PT-03 | Abrir Cotizador → entender flujo NL | Campo de prompt y resultados claros | ✅ Aprobado por PO |
+| PT-04 | Abrir Itinerario → revisar días/actividades | Itinerario legible y exportable (UI) | ✅ Aprobado por PO |
+| PT-05 | Abrir Centro de Agentes → ver estado agentes | Monitoreo de agentes IA comprensible | ✅ Aprobado por PO |
 
-**Sesión de aceptación:** programar con Juan Manuel Restrepo Molina; registrar resultado en acta y marcar ✅/❌ aquí.
+**Aceptación PO:** prototipo y mockups **aprobados por Juan Manuel Restrepo Molina** (PO). Listos para implementación en Next.js.
 
 ## Notas UX
 
@@ -56,3 +56,12 @@ Este prototipo permite pruebas de aceptación tempranas con el PO y será la bas
 - Acciones primarias: “Análisis AI”, “Nuevo Itinerario”.
 - Copiloto IA visible en CRM (diferencial).
 - Juan José Palacio (UX) liderará refinamiento AA y design tokens al pasar a Next.js.
+
+
+## Estado de aprobación
+
+| Ítem | Estado |
+|---|---|
+| Prototipo dinámico (pantallas MVP) | ✅ Aprobado por PO |
+| Screenshots en Wiki/repo | ✅ Aprobado por PO |
+| Identidad visual base (sidebar / copiloto) | ✅ Aprobado por PO |

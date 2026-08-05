@@ -1,5 +1,10 @@
 # Presentación / Sustentación — Sprint 0
 
+## Estado
+
+> **Guion listo y aprobado para sustentación.** Artefactos de producto ya aprobados por el PO.
+> Lo único que falta como evidencia administrativa: capturas de meetings y firma del acta inicial.
+
 Formato sugerido: **pitch 8–12 min** + Q&A.
 
 ## Guion (obligatorios del documento maestro)
@@ -47,7 +52,7 @@ Formato sugerido: **pitch 8–12 min** + Q&A.
 
 ## Archivos
 
-Colocar el deck exportado en `documentation/presentacion/` (PDF/PPTX).
+Colocar el deck exportado en `documentation/presentation/` (PDF/PPTX).
 
 ## Notas de evaluación
 
