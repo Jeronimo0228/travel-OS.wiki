@@ -2,6 +2,30 @@
 
 ## Estado
 
+## Deck listo (10 diapositivas)
+
+Archivo en el repo:
+
+- [documentation/presentation/sprint-0-deck.html](https://github.com/Jeronimo0228/travel-OS/blob/main/documentation/presentation/sprint-0-deck.html)
+- Instrucciones: [documentation/presentation/README.md](https://github.com/Jeronimo0228/travel-OS/blob/main/documentation/presentation/README.md)
+
+Presentar en local:
+
+```bash
+cd travel-OS
+python3 -m http.server 8765
+# http://127.0.0.1:8765/documentation/presentation/sprint-0-deck.html
+```
+
+### Demo mockups (verificado)
+
+```bash
+cd TravelOS-AI-Ecosystem
+npm run dev -- --host 127.0.0.1 --port 5173
+# Panel, CRM, Cotizador, Itinerario, Agentes → HTTP 200
+```
+
+
 > **Guion listo y aprobado para sustentación.** Artefactos de producto ya aprobados por el PO.
 > Lo único que falta como evidencia administrativa: capturas de meetings y firma del acta inicial.
 
