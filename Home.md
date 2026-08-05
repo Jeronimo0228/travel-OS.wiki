@@ -4,34 +4,49 @@ Bienvenido a la base de conocimiento del **Proyecto Integrador 2 — TravelOS AI
 
 Esta Wiki es el canal de entrega de artefactos al Product Owner (cliente) y al profesor (revisor externo).
 
+> **Estado Sprint 0:** definición, arquitectura, mockups, backlog y alcance MVP **aprobados por el PO** (Juan Manuel Restrepo Molina). Guion de sustentación listo. Pendiente solo: evidencias gráficas de meetings y firma/escaneo del acta inicial.
+
 | Campo | Valor |
 |---|---|
 | Repo | [https://github.com/Jeronimo0228/travel-OS](https://github.com/Jeronimo0228/travel-OS) |
 | Issues / Backlog | [https://github.com/Jeronimo0228/travel-OS/issues](https://github.com/Jeronimo0228/travel-OS/issues) |
 | Milestones | [https://github.com/Jeronimo0228/travel-OS/milestones](https://github.com/Jeronimo0228/travel-OS/milestones) |
 | Mockups (screenshots) | [https://github.com/Jeronimo0228/travel-OS/tree/main/documentation/mockups/screenshots](https://github.com/Jeronimo0228/travel-OS/tree/main/documentation/mockups/screenshots) |
-| Actas | [https://github.com/Jeronimo0228/travel-OS/tree/main/documentation/ceremonias](https://github.com/Jeronimo0228/travel-OS/tree/main/documentation/ceremonias) |
+| Actas / ceremonias | [https://github.com/Jeronimo0228/travel-OS/tree/main/documentation/ceremonies](https://github.com/Jeronimo0228/travel-OS/tree/main/documentation/ceremonies) |
+| Fotos del equipo | [https://github.com/Jeronimo0228/travel-OS/tree/main/documentation/team](https://github.com/Jeronimo0228/travel-OS/tree/main/documentation/team) |
 
-## Sprint 0 — Definición del Producto ✅
+## Equipo
 
-| Entregable | Página |
-|---|---|
-| Home Sprint 0 | [Sprint-0-Home](Sprint-0-Home) |
-| Definición del Producto | [01-Definicion-del-Producto](01-Definicion-del-Producto) |
-| Story Mapping y Backlog | [04-Story-Mapping-y-Backlog](04-Story-Mapping-y-Backlog) |
-| Arquitectura | [05-Arquitectura](05-Arquitectura) |
-| Diseño de Interfaces / Mockups | [06-Diseno-de-Interfaces](06-Diseno-de-Interfaces) |
-| Acuerdos con el Cliente | [07-Acuerdos-con-el-Cliente](07-Acuerdos-con-el-Cliente) |
-| Ceremonias y evidencias | [08-Ceremonias](08-Ceremonias) |
-| Presentación / Sustentación | [09-Presentacion-Sustentacion](09-Presentacion-Sustentacion) |
-| Stack tecnológico | [10-Stack-Tecnologico](10-Stack-Tecnologico) |
-| Milestones y estado del MVP | [11-Milestones-y-Estado-MVP](11-Milestones-y-Estado-MVP) |
+| | Integrante | Rol |
+|---|---|---|
+| ![Jerónimo](https://raw.githubusercontent.com/Jeronimo0228/travel-OS/main/documentation/team/jeronimo.jpg) | Jerónimo Restrepo Ángel | Scrum Master + DevSecOps |
+| ![Santiago](https://raw.githubusercontent.com/Jeronimo0228/travel-OS/main/documentation/team/santiago.jpg) | Santiago Arboleda Giraldo | Frontend Developer |
+| ![Samuel](https://raw.githubusercontent.com/Jeronimo0228/travel-OS/main/documentation/team/samuel.jpg) | Samuel Madrid Ossa | Backend Developer |
+| | Miguel Mercado Mercado | QA Engineer *(foto pendiente de re-carga)* |
+| ![Juan José](https://raw.githubusercontent.com/Jeronimo0228/travel-OS/main/documentation/team/juanjose.jpg) | Juan José Palacio Zuluaga | UX/UI Designer |
+
+**PO / Cliente:** Juan Manuel Restrepo Molina — CEO, Punto D' Partida.
+
+## Sprint 0 — Definición del Producto ✅ (aprobado por PO)
+
+| Entregable | Página | Estado |
+|---|---|---|
+| Home Sprint 0 | [Sprint-0-Home](Sprint-0-Home) | ✅ |
+| Definición del Producto | [01-Definicion-del-Producto](01-Definicion-del-Producto) | ✅ PO |
+| Story Mapping y Backlog | [04-Story-Mapping-y-Backlog](04-Story-Mapping-y-Backlog) | ✅ PO |
+| Arquitectura | [05-Arquitectura](05-Arquitectura) | ✅ PO |
+| Diseño de Interfaces / Mockups | [06-Diseno-de-Interfaces](06-Diseno-de-Interfaces) | ✅ PO |
+| Acuerdos con el Cliente | [07-Acuerdos-con-el-Cliente](07-Acuerdos-con-el-Cliente) | ✅ PO |
+| Ceremonias y evidencias | [08-Ceremonias](08-Ceremonias) | 🟡 Actas OK; faltan evidencias gráficas + firma |
+| Presentación / Sustentación | [09-Presentacion-Sustentacion](09-Presentacion-Sustentacion) | ✅ Guion listo |
+| Stack tecnológico | [10-Stack-Tecnologico](10-Stack-Tecnologico) | ✅ |
+| Milestones y estado del MVP | [11-Milestones-y-Estado-MVP](11-Milestones-y-Estado-MVP) | ✅ |
 
 ## Navegación por sprints
 
 | Sprint | Enfoque | Estado MVP |
 |---|---|---|
-| [Sprint 0](Sprint-0-Home) | Definición del producto | ✅ Cerrado (definición) |
+| [Sprint 0](Sprint-0-Home) | Definición del producto | ✅ Cerrado (definición aprobada por PO) |
 | Sprint 1 | Fundación + CRM núcleo | Abierto (~25% al cerrar) |
 | Sprint 2 | Cotizador IA + itinerarios | Abierto (~65% al cerrar) |
 | Sprint 3 | Portal viajero + piloto | Abierto (~100% MVP al cerrar) |
