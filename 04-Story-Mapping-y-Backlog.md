@@ -1,9 +1,8 @@
 # Story Mapping y Backlog del Producto
 
 ## Story Mapping
-
-**Herramienta recomendada para tablero visual:** Miro / FigJam (exportar PNG a `documentation/elicitation/story-map.png`).  
-A continuación el mapa lógico del MVP:
+For a clearer view of the map, you can access the Miro board directly at the following link:
+[User Story mappging in Miro](https://miro.com/app/live-embed/uXjVH2h_t5c=/?embedMode=view_only_without_ui&moveToViewport=1218%2C-1105%2C4624%2C2261&embedId=903173238583)
 
 ```mermaid
 flowchart TB
