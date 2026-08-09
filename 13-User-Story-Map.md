@@ -2,7 +2,7 @@
 
 **Goal:** Identify the main system functionalities and the technology that supports them.
 
-**Tool note:** This map can be mirrored in [Miro](https://miro.com/) for a sticky-note workshop board.
+**Tool note:** This map can be mirrored in [Miro](https://miro.com/app/board/uXjVH2h_t5c=/?share_link_id=875912948633) for a sticky-note workshop board.
 
 **Releases ↔ delivery plan**
 
