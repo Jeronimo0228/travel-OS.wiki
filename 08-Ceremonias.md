@@ -32,3 +32,12 @@ documentation/ceremonies/evidence/MINUTES-002/
 ```
 
 Cada acta deja la **sección 8** libre específicamente para estas evidencias.
+
+## Actas Sprint 1
+
+| ID | Ceremonia | Acta |
+|---|---|---|
+| MINUTES-003 | Sprint 1 Planning | [Ver acta](https://github.com/Jeronimo0228/travel-OS/blob/main/documentation/ceremonies/MINUTES-003-Sprint1-Planning.md) |
+
+Evidencias: `documentation/ceremonies/evidence/MINUTES-003/`
+

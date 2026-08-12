@@ -47,13 +47,24 @@ Esta Wiki es el canal de entrega de artefactos al Product Owner (cliente) y al p
 | Sprint | Enfoque | Estado MVP |
 |---|---|---|
 | [Sprint 0](Sprint-0-Home) | Definición del producto | ✅ Cerrado (definición aprobada por PO) |
-| Sprint 1 | Fundación + CRM núcleo | Abierto (~25% al cerrar) |
+| [Sprint 1](Sprint-1-Home) | Fundación + CRM núcleo | En curso (~25% al cerrar) |
 | Sprint 2 | Cotizador IA + itinerarios | Abierto (~65% al cerrar) |
 | Sprint 3 | Portal viajero + piloto | Abierto (~100% MVP al cerrar) |
 
 ## Prototipo UI de referencia
 
 Repositorio externo de mockups interactivos: [nickamam08/TravelOS-AI-Ecosystem](https://github.com/nickamam08/TravelOS-AI-Ecosystem)
+
+
+## Sprint 1 — MVP Versión 1
+
+| Entregable | Página |
+|---|---|
+| Home Sprint 1 | [Sprint-1-Home](Sprint-1-Home) |
+| Plan de Negocios | [14-Plan-de-Negocios](14-Plan-de-Negocios) |
+| Pruebas funcionales | [15-Pruebas-Funcionales-Sprint-1](15-Pruebas-Funcionales-Sprint-1) |
+| Calidad del software | [16-Calidad-del-Software](16-Calidad-del-Software) |
+| Presentación Sprint 1 | [17-Presentacion-Sprint-1](17-Presentacion-Sprint-1) |
 
 ## Coding work plans (repo)
 
