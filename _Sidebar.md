@@ -22,3 +22,16 @@
 * [Calidad software](16-Calidad-del-Software)
 * [Presentación S1](17-Presentacion-Sprint-1)
 
+**Sprint 2**
+* [Sprint 2 Home](Sprint-2-Home)
+* [Protocolo de usabilidad](18-Protocolo-Usabilidad)
+* [Pruebas automáticas](19-Pruebas-Automaticas)
+* [Pruebas funcionales S2](20-Pruebas-Funcionales-Sprint-2)
+
+**Sprint 3**
+* [Sprint 3 Home](Sprint-3-Home)
+* [Despliegue](24-Despliegue)
+* [Manual de usuario](23-Manual-de-Usuario)
+* [Resultados de usabilidad](22-Resultados-Usabilidad)
+* [Pruebas funcionales S3](21-Pruebas-Funcionales-Sprint-3)
+* [Ceremonias S2 y S3](25-Ceremonias-Sprint-2-y-3)
