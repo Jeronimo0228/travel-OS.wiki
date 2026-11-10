@@ -22,7 +22,7 @@
 
 1. Abrir https://api.travel-os.pdpcomunica.com/api/health 5 minutos antes (evita el arranque en frío).
 2. Entrar a la demo en una pestaña y tener el celular con el enlace del portal.
-3. Pegar los resultados de usabilidad en la constante `USABILIDAD` del deck (ver [README de presentaciones](https://github.com/Jeronimo0228/travel-OS/blob/main/documentation/presentation/README.md)).
+3. Resultados de usabilidad ya cargados en `USABILIDAD` del deck (SUS 76 · Wiki 22).
 4. Plan B sin internet: el deck tiene todas las capturas embebidas.
 
 ## Presentaciones anteriores
