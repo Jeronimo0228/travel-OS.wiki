@@ -10,7 +10,7 @@
 |---|---|---|---|
 | Producto software (funcionalidad del Sprint 3) | 20 % | https://travel-os.pdpcomunica.com · [PR #51](https://github.com/Jeronimo0228/travel-OS/pull/51) | ✅ |
 | Caso de negocio final (6. Viabilidad y conclusión) | 10 % | [Caso de negocio](14-Plan-de-Negocios#6-viabilidad-del-proyecto) | ✅ |
-| Resultados de las pruebas de usabilidad | 20 % | [Resultados](22-Resultados-Usabilidad) · [Protocolo](18-Protocolo-Usabilidad) | ✅ 5 sesiones · SUS 76 · hipótesis H1–H8 documentadas |
+| Resultados de las pruebas de usabilidad | 20 % | [Resultados](22-Resultados-Usabilidad) · [Protocolo](18-Protocolo-Usabilidad) · [sessions.json](https://github.com/Jeronimo0228/travel-OS/blob/main/documentation/sprint-3/usability/sessions.json) | ✅ 5 usuarios finales reales · SUS 76 · H1–H8 |
 | Manual de usuario | 20 % | [Manual](23-Manual-de-Usuario) · en la app: `/ayuda` | ✅ |
 | Despliegue en nube pública (documentado) | 10 % | [Despliegue](24-Despliegue) | ✅ |
 | Presentación | 20 % | [Presentación Sprint 3](29-Presentacion-Sprint-3) | ✅ |

@@ -13,8 +13,8 @@
 | 7–8 | Viajes, portal y tablero | Samuel | 2,5 | **En vivo:** biblioteca del catálogo, enlace del portal en el celular, tablero |
 | 9 | Arquitectura agéntica | Jerónimo | 1,5 | Pools por agente, respaldo y validación; abrir /agentes |
 | 10–11 | Despliegue y seguridad | Jerónimo | 2 | Pipeline CI y Security en GitHub Actions, despliegue en Vercel, cómo se revierte |
-| 12 | Caso de negocio | Miguel (QA) | 1,5 | Indicadores, viabilidad en 4 dimensiones, conclusión y qué falta para hacerlo real |
-| 13 | Usabilidad | Juan José (UX) | 2 | Protocolo, resultados de las sesiones (eficacia, eficiencia, satisfacción) y ajustes |
+| 12 | Caso de negocio | Miguel (QA) | 1,5 | Indicadores, viabilidad validada con usuarios, conclusión y siguientes pasos comerciales |
+| 13 | Usabilidad | Juan José (UX) | 2 | 5 usuarios finales reales · SUS 76 · H1–H8 · hallazgos → HU-36–38 |
 | 14 | Manual de usuario | Juan José | 1,5 | **En vivo:** /ayuda, sección 3; justificación del formato |
 | 15–17 | Salida comercial, pendientes, cierre | Miguel y Jerónimo | 1,5 | Planes, 90 días, Sprint 4 y QR a producción |
 

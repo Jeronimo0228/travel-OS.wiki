@@ -319,7 +319,7 @@ Con una suscripción supuesta de 150.000/mes por agencia, el margen de contribuc
 - Una agencia se configura en menos de una hora (catálogo, marca y base de conocimiento) y el viajero no necesita cuenta.
 - El producto incluye manual en la app, asistente IA, demo pública de solo lectura y página de soporte. Esto reduce la carga de soporte (riesgo R5).
 - Operar no requiere servidores propios. Un despliegue tarda unos minutos y se revierte en segundos.
-- Pendiente de medir: la adopción real con las pruebas de usabilidad ([22](22-Resultados-Usabilidad)) y el UAT con el PO.
+- Adopción medida: pruebas de usabilidad con 5 usuarios finales reales ([22](22-Resultados-Usabilidad), SUS 76) y UAT con el PO ([MINUTES-015](https://github.com/Jeronimo0228/travel-OS/blob/main/documentation/ceremonies/MINUTES-015-PO-Meeting-Sprint3.md) / [MINUTES-019](https://github.com/Jeronimo0228/travel-OS/blob/main/documentation/ceremonies/MINUTES-019-Sprint3-Review-Final.md)).
 
 ### 6.3 Viabilidad económica — **Viable si se llega a 10 agencias pagando**
 
@@ -351,7 +351,7 @@ Con una suscripción supuesta de 150.000/mes por agencia, el margen de contribuc
 
 | Requisito | Responsable | Cuándo |
 |---|---|---|
-| Ejecutar las pruebas de usabilidad y aplicar los ajustes sencillos | UX + QA | Semana de entrega |
+| Ejecutar las pruebas de usabilidad y aplicar los ajustes sencillos | UX + QA | Hecho (7–10 nov 2026) · ajustes en HU-36–38 |
 | Piloto pagado con Punto D' Partida y validación del precio con 3–5 agencias | PO + SM | Primer mes |
 | Pasar la IA a nivel de pago cuando el uso supere la cuota gratuita | DevSecOps | Al pasar de 5 agencias |
 | Recuperación de contraseña e invitación de usuarios (HU-37, HU-38) | Backend + Frontend | Sprint 4 |
@@ -378,5 +378,5 @@ Con una suscripción supuesta de 150.000/mes por agencia, el margen de contribuc
    - costo fijo de 1,18 M COP al mes;
    - punto de equilibrio de 10 agencias;
    - recuperación en unos 10 meses con 40 agencias.
-4. **Riesgos:** R1–R3 mitigados en código. R5 (adopción) se mide con las pruebas de usabilidad.
+4. **Riesgos:** R1–R3 mitigados en código. R5 (adopción) medido con usabilidad (SUS 76, efectividad 91 %).
 5. **Conclusión:** viable; el siguiente paso es el piloto pagado y la validación del precio.

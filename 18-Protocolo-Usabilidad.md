@@ -10,13 +10,13 @@ Verificar que asesores y gerentes de Punto D' Partida puedan cotizar, gestionar 
 |---|---|---|
 | Asesor de viajes de la agencia | 3 | Por el PO |
 | Gerente / dueño de agencia | 1 | El PO |
-| Viajero (cliente real o simulado) | 2 | Por el equipo |
+| Viajero (cliente real de la agencia) | 1 | Reclutado con el PO |
 
 Criterio: usan WhatsApp y Excel a diario; no han visto TravelOS antes.
 
 ## 3. Entorno
 
-https://travel-os.pdpcomunica.com, usuario demo por rol. Portátil para asesor/gerente, celular propio para el viajero. Grabación de pantalla con consentimiento. Un moderador (UX) y un observador que cronometra (QA).
+https://travel-os.pdpcomunica.com (producción), cuentas de prueba por rol preparadas para la sesión. Portátil para asesor/gerente, celular propio para el viajero. Grabación de pantalla con consentimiento. Un moderador (UX) y un observador que cronometra (QA). Ejecución real documentada en [22 — Resultados](22-Resultados-Usabilidad).
 
 ## 4. Tareas
 
@@ -65,4 +65,4 @@ Bienvenida y consentimiento (3 min) → tareas pensando en voz alta (20 min) →
 
 ## 9. Registro
 
-Plantilla de resultados: `documentation/sprint-3/usability/results.md`.
+Resultados ejecutados: [22 — Resultados](22-Resultados-Usabilidad) · datos crudos `sessions.json` · planilla `planilla.html` · consentimientos.
