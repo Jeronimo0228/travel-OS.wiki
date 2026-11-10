@@ -10,9 +10,9 @@
 
 | Tipo de usuario | Secciones |
 |---|---|
-| Admin | 1, 4, 7, 8, 9 |
-| Gerente | 1, 2, 3, 4, 5, 7, 8, 9 |
-| Asesor | 1, 2, 3, 5, 7, 8 |
+| Admin | 1, 4, 7, 8, 9, 10, 11, 12 |
+| Gerente | 1, 2, 3, 4, 5, 7, 8, 9, 11, 12 |
+| Asesor | 1, 2, 3, 5, 7, 8, 11 |
 | Viajero | 6 |
 
 ## 1. Ingresar a TravelOS
@@ -52,7 +52,7 @@
 
 **Para:** Admin, Gerente
 
-1. En la barra lateral entra a «Base IA».
+1. Entra a «Base IA» en el menú principal (o desde el aviso del cotizador cuando falta información).
 2. Escribe el tono de comunicación, las políticas (anticipos, cancelación, qué incluye) y las preguntas frecuentes.
 3. Guarda. Las siguientes cotizaciones y el copiloto usarán ese contenido en títulos, resúmenes y razones.
 
@@ -64,8 +64,9 @@
 
 1. Entra a «Viajes y Portal» y abre una reserva.
 2. Agrega actividades por día al itinerario. Con la «Biblioteca del catálogo» añades hoteles y actividades de tu catálogo eligiendo el día y la hora.
-3. Pulsa «Generar enlace del portal» y envíalo con los botones de WhatsApp o correo. El enlace dura 24 horas y generar uno nuevo invalida el anterior.
-4. Responde los mensajes del viajero desde el chat de la reserva.
+3. Cada actividad tiene «Editar» y «Eliminar». En «Documentos» puedes subir el voucher o el tiquete (PDF, JPG o PNG de hasta 4 MB) y el viajero lo ve en su portal.
+4. Pulsa «Generar enlace del portal» y envíalo con los botones de WhatsApp o correo. El enlace dura 24 horas y generar uno nuevo invalida el anterior.
+5. Responde los mensajes del viajero desde el chat de la reserva.
 
 ![5. Armar el viaje y compartir el portal](https://raw.githubusercontent.com/Jeronimo0228/travel-OS/main/apps/web/public/manual/04-viaje-detalle.png)
 
@@ -98,13 +99,39 @@
 
 ![8. Centro de Agentes](https://raw.githubusercontent.com/Jeronimo0228/travel-OS/main/apps/web/public/manual/13-centro-agentes.png)
 
-## 9. Configuración de la agencia
+## 9. Mantener el catálogo
+
+**Para:** Admin, Gerente
+
+1. En la barra lateral entra a «Catálogo». Verás los hoteles y actividades que usa el cotizador, con su precio por noche o por persona.
+2. «Nuevo ítem» agrega un producto; «Editar» cambia nombre, destino, descripción o precio. La descripción ayuda a la IA a elegir.
+3. «Archivar» saca un producto de las nuevas cotizaciones sin borrar las que ya lo usan; «Mostrar archivados» y «Restaurar» lo devuelven.
+4. «Importar CSV»: descarga la plantilla, llénala en Excel o Google Sheets y súbela. Si una fila tiene error, el sistema dice cuál y no importa nada.
+
+## 10. Invitar a tu equipo y gestionar accesos
+
+**Para:** Admin
+
+1. Entra a «Usuarios». Escribe el correo y el rol (asesor, gerente o administrador) y pulsa «Invitar».
+2. La persona recibe el enlace por correo; también puedes copiarlo o enviarlo por WhatsApp. Vence en 7 días y sirve una sola vez.
+3. Cambia el rol desde la lista. «Desactivar» impide entrar y cierra de inmediato sus sesiones abiertas; «Reactivar» lo devuelve.
+4. Si alguien olvidó su contraseña, pulsa «Enlace de contraseña» y envíaselo (vence en 30 minutos). También puede usar «¿Olvidaste tu contraseña?» en el inicio de sesión.
+
+## 11. Red mayorista
+
+**Para:** Admin, Gerente, Asesor
+
+1. Agencia aliada: en «Red mayorista» → «Mis mayoristas» el administrador acepta la invitación del mayorista.
+2. En «Programas disponibles» ves la tarifa neta, tu comisión y los cupos de cada salida. Elige la salida, escribe el viajero y los pasajeros y pulsa «Solicitar cupos».
+3. En «Mis reservas» sigues el estado (solicitada, confirmada o cancelada) y puedes cancelar mientras el mayorista no la confirme.
+4. Mayorista: el administrador activa «Operar también como mayorista». Luego crea programas con sus salidas y cupos, los publica, invita agencias por su identificador con un porcentaje de comisión y confirma las reservas en «Reservas recibidas».
+
+## 12. Configuración de la agencia
 
 **Para:** Admin, Gerente
 
 1. «Marca blanca»: sube el logo y elige el color principal de tu agencia.
 2. «Auditoría» (solo Admin): consulta quién hizo cada cambio, incluidos los accesos al portal.
-
 
 ## Preguntas frecuentes
 
@@ -118,7 +145,11 @@
 
 **El enlace del portal del viajero ya no abre.** Los enlaces duran 24 horas y generar uno nuevo invalida el anterior. Genera otro desde la reserva y envíalo.
 
-**Olvidé la contraseña o me bloqueó el login.** Tras 10 intentos fallidos el ingreso se bloquea 15 minutos. Si no la recuerdas, escribe a soporte (contacto@pdpcomunica.com) para restablecerla. La recuperación por correo está planeada (HU-37).
+**Olvidé la contraseña o me bloqueó el login.** Tras 10 intentos fallidos el ingreso se bloquea 15 minutos. En la pantalla de inicio de sesión toca «¿Olvidaste tu contraseña?» y te llega un enlace que dura 30 minutos; también puedes pedirle al administrador de tu agencia que te genere uno desde «Usuarios».
+
+**¿Cómo entra alguien nuevo de mi equipo?** El administrador lo invita desde «Usuarios»; la persona abre el enlace, escribe su nombre y crea su contraseña.
+
+**¿Qué archivos puedo subir al viaje?** PDF, JPG o PNG de hasta 4 MB. El viajero los ve en su portal.
 
 **¿Quién ve mis prospectos?** El asesor ve los suyos; el gerente y el administrador ven los de toda la agencia. Ninguna otra agencia ve tus datos.
 

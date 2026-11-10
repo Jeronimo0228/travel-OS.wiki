@@ -56,7 +56,7 @@ flowchart LR
 
 - Cargar llaves: `scripts/set-ai-keys.sh` (las pide sin mostrarlas y las guarda cifradas en Vercel).
 - Ver estado: Centro de Agentes → «Estado de la IA» (administrador) o `GET /api/ai/status`.
-- Limitación conocida: el enfriamiento y el límite por usuario viven en memoria de cada instancia serverless. Para tráfico alto se mueven a Redis (ya está en `docker-compose`).
+- El enfriamiento de llaves y el límite por usuario son compartidos entre instancias en PostgreSQL (HU-31), con respaldo en memoria si la base no responde.
 
 ---
 Fuente en el repositorio: [documentation/sprint-3/agentic-architecture.md](https://github.com/Jeronimo0228/travel-OS/blob/main/documentation/sprint-3/agentic-architecture.md)

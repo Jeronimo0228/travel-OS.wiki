@@ -312,7 +312,7 @@ Con una suscripción supuesta de 150.000/mes por agencia, el margen de contribuc
   - la IA solo puede elegir IDs del catálogo;
   - los precios los calcula el sistema;
   - todas las consultas filtran por agencia, con pruebas e2e de aislamiento.
-- **Escala:** Vercel Functions escalan horizontalmente. Lo que queda (límites en Redis, Zod 4) está planeado en el Sprint 4.
+- **Escala:** Vercel Functions escalan horizontalmente; los límites de IA son compartidos entre instancias (HU-31) y las dependencias no tienen vulnerabilidades (HU-32).
 
 ### 6.2 Viabilidad operativa — **Viable**
 
@@ -354,7 +354,7 @@ Con una suscripción supuesta de 150.000/mes por agencia, el margen de contribuc
 | Ejecutar las pruebas de usabilidad y aplicar los ajustes sencillos | UX + QA | Hecho (7–10 nov 2026) · ajustes en HU-36–38 |
 | Piloto pagado con Punto D' Partida y validación del precio con 3–5 agencias | PO + SM | Primer mes |
 | Pasar la IA a nivel de pago cuando el uso supere la cuota gratuita | DevSecOps | Al pasar de 5 agencias |
-| Recuperación de contraseña e invitación de usuarios (HU-37, HU-38) | Backend + Frontend | Sprint 4 |
+| Recuperación de contraseña, invitación de usuarios, editor de catálogo y red mayorista (HU-33 a HU-38) | Backend + Frontend | ✅ Hecho (Sprint 4) |
 | Revisión legal, contrato de encargo y facturación electrónica | PDP | Antes del segundo cliente |
 | Plan comercial de 90 días ([Salida comercial](28-Salida-Comercial)) | PO + PDP | Primer trimestre |
 
@@ -367,7 +367,7 @@ Con una suscripción supuesta de 150.000/mes por agencia, el margen de contribuc
 - **Recomendación:**
   - salir al mercado con el piloto pagado de Punto D' Partida;
   - validar el precio con 3–5 agencias de Medellín antes de invertir en pauta;
-  - usar el Sprint 4 para lo que piden los clientes empresariales: usuarios, contraseñas y red de mayoristas.
+  - el Sprint 4 ya entregó lo que piden los clientes empresariales (usuarios, contraseñas, catálogo y red mayorista); lo siguiente es facturación electrónica y revisión legal.
 
 ## Resumen para la sustentación
 

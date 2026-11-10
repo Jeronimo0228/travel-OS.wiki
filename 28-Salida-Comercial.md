@@ -44,11 +44,12 @@ Pago mensual o anual (2 meses de descuento). Onboarding incluido: catálogo, mar
 | Producción con dominio propio, HTTPS y despliegue reversible | ✅ |
 | Multiempresa con datos aislados, roles y auditoría | ✅ |
 | IA con redundancia de llaves y proveedores, salida validada | ✅ |
-| Pipeline DevSecOps (SAST, SCA, secretos) y 234 pruebas en CI | ✅ |
+| Pipeline DevSecOps (SAST, SCA, secretos) y 271 pruebas en CI | ✅ |
 | SEO técnico: metadatos, Open Graph, JSON-LD, sitemap, robots, `llms.txt`, favicon e íconos | ✅ |
 | Política de datos (Ley 1581) y términos de uso | ✅ Requiere revisión de un abogado antes de firmar con clientes |
 | Accesibilidad: foco visible, objetivos táctiles de 44 px, etiquetas ARIA, responsive | ✅ |
-| Recuperación de contraseña e invitación de usuarios | 🟡 HU-37 y HU-38 (Sprint 4) |
+| Recuperación de contraseña, invitación y desactivación de usuarios | ✅ HU-37 y HU-38 |
+| Editor de catálogo con importación CSV y red mayorista | ✅ HU-34 y HU-33 |
 | Facturación electrónica y cobro recurrente | 🟡 Por definir con el PO |
 
 ## Canales y primeros 90 días

@@ -24,7 +24,8 @@ CI (`.github/workflows/ci.yml`) corre en cada pull request: lint, pruebas unitar
 | API unitarias (Jest) | 88 | ✅ 88/88 |
 | API e2e contra PostgreSQL y Redis reales | 35 | ✅ 35/35 |
 | Web (Vitest) | 111 | ✅ 111/111 |
-| **Total en CI** | **234** | ✅ |
+| **Total en CI (Sprint 3)** | **234** | ✅ |
+| **Total en CI tras el Sprint 4** | **271** (96 + 56 + 119) | ✅ — ver [Sprint 4](30-Sprint-4) |
 | Agentes en producción (`scripts/agents-smoke.mjs`) | 10 | ✅ 10/10 |
 | Recorrido visual en producción (Chrome + iPhone WebKit, `scripts/ui-walkthrough.mjs`) | 7 pantallas × 2 | ✅ sin errores |
 

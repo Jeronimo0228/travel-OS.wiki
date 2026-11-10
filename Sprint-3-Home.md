@@ -31,6 +31,10 @@
 | HU-30 | Enviar la cotización por WhatsApp | [#57](https://github.com/Jeronimo0228/travel-OS/issues/57) |
 | HU-16 (ampliación) | Biblioteca del catálogo en el viaje (Santiago Arboleda) | [PR #46](https://github.com/Jeronimo0228/travel-OS/pull/46) |
 
+## Sprint 4 (planeado y ejecutado)
+
+Las 8 historias del Sprint 4 hipotético (HU-31 a HU-38) se construyeron, se probaron y se cerraron: [Sprint 4](30-Sprint-4).
+
 ## Documentación técnica
 
 - [Arquitectura agéntica segura](26-Arquitectura-Agentica-Segura)

@@ -20,7 +20,7 @@ flowchart LR
 
 | Área | Control | Dónde |
 |---|---|---|
-| Autenticación | JWT en cookie `httpOnly`, `Secure`, `SameSite=Lax`; bcrypt; bloqueo tras 10 intentos fallidos por IP y correo durante 15 min | `auth.controller.ts` |
+| Autenticación | JWT en cookie `httpOnly`, `Secure`, `SameSite=Lax`, validado contra la base en cada petición (usuario activo y `sessionVersion`); bcrypt; bloqueo tras 10 intentos fallidos; recuperación con enlace de un solo uso | `auth.controller.ts`, `jwt.strategy.ts`, `account.service.ts` |
 | Autorización | Roles ADMIN, GERENTE y ASESOR; cada consulta filtra por `agencyId` (multiempresa); el asesor solo ve lo suyo | `roles.guard.ts`, servicios |
 | Demo pública | Agencia demo de solo lectura: solo se permiten el cotizador, el PDF, el portal y el asistente | `demo-readonly.ts` |
 | Portal del viajero | Token aleatorio guardado como hash, vence en 24 h, uno nuevo invalida el anterior, 20 intentos fallidos/min bloquean | `portal-token.guard.ts` |
@@ -33,11 +33,12 @@ flowchart LR
 | Legal | Política de tratamiento de datos (Ley 1581 de 2012) y términos de uso | `/privacidad`, `/terminos` |
 | Divulgación | `SECURITY.md` y `/.well-known/security.txt` | repositorio y web |
 
-## Riesgos de seguridad abiertos
+## Riesgos de seguridad
 
-| Riesgo | Mitigación actual | Plan |
-|---|---|---|
-| GHSA-mrhx-c7xc-m3w5 (Zod 3) | Cuerpo ≤ 100 kB y arreglos con `max()` | HU-32 (Zod 4) |
-| Límites de IA en memoria por instancia | Suficiente para la carga actual | HU-31 (Redis) |
-| Sin recuperación de contraseña por correo | Soporte restablece manualmente | HU-37 |
-| CSP completa con `script-src` | Cabeceras actuales + React escapa todo el contenido | Agregar nonces en Next.js |
+| Riesgo | Estado |
+|---|---|
+| GHSA-mrhx-c7xc-m3w5 (Zod 3) | ✅ Cerrado con Zod 4 (HU-32); `pnpm audit --prod` sin vulnerabilidades |
+| Límites de IA en memoria por instancia | ✅ Cerrado: contadores y descansos en PostgreSQL (HU-31) |
+| Sin recuperación de contraseña | ✅ Cerrado: enlace de un solo uso (HU-37) |
+| Usuarios que dejan la agencia | ✅ Cerrado: desactivar cierra sus sesiones al instante (HU-38) |
+| CSP completa con `script-src` | Abierto: se mitiga con las cabeceras actuales y porque React escapa todo el contenido. Siguiente paso: nonces en Next.js |

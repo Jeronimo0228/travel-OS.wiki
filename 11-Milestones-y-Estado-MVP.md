@@ -55,7 +55,7 @@ Los milestones de GitHub cierran cada sprint y declaran el **estado del MVP** co
 | 3 | Sprint 2 — Cotizador IA + Itinerarios | Cerrado | 8/8 |
 | 4 | Sprint 3 — Portal + Insights + Piloto | Cerrado | 5/5 |
 | 5 | Sprint 3 — Cierre y salida a producción | Cerrado al fusionar el PR #51 | 6/6 |
-| 6 | Sprint 4 (hipotético) — Evolución | Abierto (backlog futuro) | 0/8: HU-31 a HU-38 |
+| 6 | Sprint 4 (hipotético) — Evolución | Cerrado: ejecutado completo ([Sprint 4](30-Sprint-4)) | 8/8: HU-31 a HU-38 |
 
 ## Links
 
