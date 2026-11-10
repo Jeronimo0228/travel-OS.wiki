@@ -49,9 +49,9 @@ Esta Wiki es el canal de entrega de artefactos al Product Owner (cliente) y al p
 | [Sprint 0](Sprint-0-Home) | Definición del producto | ✅ Cerrado (definición aprobada por PO) |
 | [Sprint 1](Sprint-1-Home) | Fundación + CRM núcleo | ✅ Cerrado |
 | [Sprint 2](Sprint-2-Home) | Cotizador IA + itinerarios | ✅ Cerrado |
-| [Sprint 3](Sprint-3-Home) | Portal viajero + piloto | ✅ Cerrado · en producción: https://travel-os.pdpcomunica.com |
+| [Sprint 3](Sprint-3-Home) | Portal, insights, agentes IA y salida a producción | ✅ Producto final en producción: https://travel-os.pdpcomunica.com |
 
-**Producción:** https://travel-os.pdpcomunica.com · [Despliegue](24-Despliegue) · [Manual de usuario](23-Manual-de-Usuario)
+**Producción:** https://travel-os.pdpcomunica.com · [Despliegue](24-Despliegue) · [Manual de usuario](23-Manual-de-Usuario) · [Caso de negocio final](14-Plan-de-Negocios) · [Presentación final](29-Presentacion-Sprint-3)
 
 ## Prototipo UI de referencia
 

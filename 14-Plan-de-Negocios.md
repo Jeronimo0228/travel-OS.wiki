@@ -1,4 +1,6 @@
-# Plan de Negocios — TravelOS AI (primera versión · Sprint 1)
+# Caso de Negocio — TravelOS AI (versión final · Sprint 3)
+
+> Documento completo: secciones 1–5 (Sprint 1), finanzas y riesgos (Sprint 2) y **viabilidad y conclusión (Sprint 3)**. Al final está el [resumen para la sustentación](#resumen-para-la-sustentación).
 
 **Producto:** TravelOS AI — sistema operativo inteligente para agencias de viajes (LATAM).  
 **Cliente / PO:** Juan Manuel Restrepo Molina — CEO, Punto D' Partida.  
@@ -282,7 +284,7 @@ Con una suscripción supuesta de 150.000/mes por agencia, el margen de contribuc
 
 | Riesgo | Estrategia | Responsable |
 |---|---|---|
-| R1 | Cadena de modelos Gemini con reintento automático y Groq como alternativa (`AI_PROVIDER`); mensaje claro al usuario; plan de pago si el piloto crece | Backend + DevSecOps |
+| R1 | Pools de llaves por agente con reserva compartida, enfriamiento por llave, cadena de modelos y respaldo Gemini → Groq → OpenRouter; límite de 20 llamadas por usuario y minuto; plan de pago si el piloto crece (Sprint 3) | Backend + DevSecOps |
 | R2 | La IA solo devuelve IDs del catálogo; el backend valida, calcula precios y regenera una vez si la propuesta es inválida | Backend |
 | R3 | Todas las consultas filtran por `agencyId`; pruebas e2e de aislamiento entre agencias en CI | Backend + QA |
 | R4 | Token de 24 h guardado con hash, revocación al emitir uno nuevo, límite de intentos y auditoría | DevSecOps |
@@ -293,32 +295,88 @@ Con una suscripción supuesta de 150.000/mes por agencia, el margen de contribuc
 
 # Versión final (Sprint 3)
 
-> Se basa en las secciones 4 y 5 (`documentation/sprint-2/business-case-v2.md`). Supuestos marcados para validar con el PO.
+> Recapitula el mercado (secciones 1–3), el producto (sección 4), las finanzas (sección 4 de la segunda versión) y los riesgos (sección 5) para concluir la viabilidad. Los supuestos económicos siguen marcados para validarse con el PO y con las primeras agencias.
 
-## 6.1 Viabilidad técnica
+## 6. Viabilidad del proyecto
 
-El MVP está en producción en infraestructura administrada de PDP (Vercel + Neon, DNS en cPanel): https://travel-os.pdpcomunica.com. Cubre CRM, cotizador con IA sobre catálogo propio, PDF, itinerario, portal del viajero, KPIs y recordatorios, con CI (lint, unitarias, e2e, build) en cada PR. Riesgo técnico principal: límites del plan gratuito de IA, mitigado con cadena de modelos y reintentos. **Viable.**
+### 6.1 Viabilidad técnica — **Viable**
 
-## 6.2 Viabilidad operativa
+- **En producción** en infraestructura administrada (Vercel + Neon, DNS en cPanel de PDP): https://travel-os.pdpcomunica.com.
+- **Todas las historias comprometidas** de los Sprints 1–3 están en Done, más el cierre: asistente IA, Centro de Agentes, envío por WhatsApp y seguridad.
+- **234 pruebas automáticas** en CI y una prueba en vivo de los agentes (10/10).
+- **El riesgo R1 (límites de la IA)**, que era el principal, quedó mitigado:
+  - pools de llaves por agente con reserva compartida;
+  - enfriamiento por llave;
+  - respaldo Gemini → Groq → OpenRouter.
+- **Riesgos R2 y R3** (alucinación y fuga entre agencias):
+  - la IA solo puede elegir IDs del catálogo;
+  - los precios los calcula el sistema;
+  - todas las consultas filtran por agencia, con pruebas e2e de aislamiento.
+- **Escala:** Vercel Functions escalan horizontalmente. Lo que queda (límites en Redis, Zod 4) está planeado en el Sprint 4.
 
-Una agencia se configura en menos de una hora: catálogo, marca y base de conocimiento. El portal no exige cuenta al viajero. Pendiente: medir la adopción con las pruebas de usabilidad (Sprint 3, en ejecución). **Viable con validación pendiente.**
+### 6.2 Viabilidad operativa — **Viable**
 
-## 6.3 Viabilidad económica
+- Una agencia se configura en menos de una hora (catálogo, marca y base de conocimiento) y el viajero no necesita cuenta.
+- El producto incluye manual en la app, asistente IA, demo pública de solo lectura y página de soporte. Esto reduce la carga de soporte (riesgo R5).
+- Operar no requiere servidores propios. Un despliegue tarda unos minutos y se revierte en segundos.
+- Pendiente de medir: la adopción real con las pruebas de usabilidad ([22](22-Resultados-Usabilidad)) y el UAT con el PO.
+
+### 6.3 Viabilidad económica — **Viable si se llega a 10 agencias pagando**
 
 | Indicador | Valor (supuestos) |
 |---|---|
 | Inversión pre-operación | 37.312.000 COP |
 | Costo fijo mensual | 1.175.000 COP |
-| Margen de contribución por agencia | 119.500 COP/mes (suscripción supuesta 150.000) |
+| Margen de contribución por agencia | 119.500 COP/mes (suscripción de referencia 150.000) |
 | Punto de equilibrio operativo | 10 agencias |
 | Recuperación de la inversión con 40 agencias | 37.312.000 / (40 × 119.500 − 1.175.000) ≈ 10,4 meses |
+| Costo de IA hoy | 0 COP (niveles gratuitos con varias llaves); en pago ≈ 15.000 COP por agencia al mes, ya incluido en el costo variable |
 
-El valor para la agencia: si una cotización pasa de ~30 min a ~2 min y un asesor hace 10 al día, libera ≈4,5 h diarias (supuesto a medir en el piloto).
+**Valor para la agencia (supuesto a medir en el piloto):**
+- Si una cotización pasa de unos 30 a unos 2 minutos y un asesor hace 10 al día, libera cerca de 4,5 horas diarias.
+- Con un asesor que cuesta 2.500.000 COP al mes, esas horas valen más que la suscripción.
 
-## 6.4 Viabilidad legal
+### 6.4 Viabilidad legal — **Viable**
 
-Tratamiento de datos personales bajo la Ley 1581 de 2012: datos por agencia aislados, auditoría de accesos, enlaces del portal con vencimiento. Pendiente: política de privacidad publicada y contrato de encargo de datos con cada agencia.
+- **Datos personales (Ley 1581 de 2012):**
+  - datos aislados por agencia, roles y auditoría de accesos;
+  - enlaces del portal con vencimiento.
+- **Documentos publicados:** [política de tratamiento de datos](https://travel-os.pdpcomunica.com/privacidad) y [términos de uso](https://travel-os.pdpcomunica.com/terminos).
+- **Pendiente antes de firmar con clientes:**
+  - revisión de un abogado;
+  - contrato de encargo de datos con cada agencia;
+  - registro del software ante la DNDA, que no tiene costo.
 
-## 6.5 Conclusión
+### 6.5 Qué se requiere para hacerlo real
 
-TravelOS es técnicamente viable y ya opera como piloto con Punto D' Partida. La viabilidad económica depende de llegar a 10 agencias pagando; el siguiente paso es ejecutar las pruebas de usabilidad, cerrar el UAT del PO y validar la disposición a pagar con 3–5 agencias de Medellín antes de invertir en pauta.
+| Requisito | Responsable | Cuándo |
+|---|---|---|
+| Ejecutar las pruebas de usabilidad y aplicar los ajustes sencillos | UX + QA | Semana de entrega |
+| Piloto pagado con Punto D' Partida y validación del precio con 3–5 agencias | PO + SM | Primer mes |
+| Pasar la IA a nivel de pago cuando el uso supere la cuota gratuita | DevSecOps | Al pasar de 5 agencias |
+| Recuperación de contraseña e invitación de usuarios (HU-37, HU-38) | Backend + Frontend | Sprint 4 |
+| Revisión legal, contrato de encargo y facturación electrónica | PDP | Antes del segundo cliente |
+| Plan comercial de 90 días ([Salida comercial](28-Salida-Comercial)) | PO + PDP | Primer trimestre |
+
+### 6.6 Conclusión
+
+**El proyecto es viable técnica, operativa, económica y legalmente.**
+
+- El producto está desplegado y completo para el alcance comprometido. Los riesgos más altos del inventario (R1, R2 y R3) tienen controles en código y pruebas automáticas.
+- La viabilidad económica depende de un supuesto concreto y medible: **10 agencias pagando 150.000 COP al mes cubren la operación** y 40 recuperan la inversión en menos de un año.
+- **Recomendación:**
+  - salir al mercado con el piloto pagado de Punto D' Partida;
+  - validar el precio con 3–5 agencias de Medellín antes de invertir en pauta;
+  - usar el Sprint 4 para lo que piden los clientes empresariales: usuarios, contraseñas y red de mayoristas.
+
+## Resumen para la sustentación
+
+1. **Mercado:** agencias y mayoristas en Colombia que cotizan en WhatsApp y Excel.
+2. **Producto:** CRM, cotizador con IA sobre su catálogo, itinerarios, portal del viajero, tablero y tres agentes de IA con controles.
+3. **Finanzas:**
+   - inversión de 37,3 M COP;
+   - costo fijo de 1,18 M COP al mes;
+   - punto de equilibrio de 10 agencias;
+   - recuperación en unos 10 meses con 40 agencias.
+4. **Riesgos:** R1–R3 mitigados en código. R5 (adopción) se mide con las pruebas de usabilidad.
+5. **Conclusión:** viable; el siguiente paso es el piloto pagado y la validación del precio.

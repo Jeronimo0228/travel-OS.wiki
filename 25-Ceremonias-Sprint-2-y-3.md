@@ -14,3 +14,8 @@
 | [MINUTES-015 — Reunión con el PO (validación Sprint 3)](https://github.com/Jeronimo0228/travel-OS/blob/main/documentation/ceremonies/MINUTES-015-PO-Meeting-Sprint3.md) | 3 | Reunión con el PO (validación Sprint 3) |
 | [MINUTES-016 — Preparación de la Sprint Review (Sprint 3)](https://github.com/Jeronimo0228/travel-OS/blob/main/documentation/ceremonies/MINUTES-016-Sprint3-Review-Prep.md) | 3 | Preparación de la Sprint Review (Sprint 3) |
 | [MINUTES-017 — Retrospectiva Sprint 3](https://github.com/Jeronimo0228/travel-OS/blob/main/documentation/ceremonies/MINUTES-017-Sprint3-Retro.md) | 3 | Retrospectiva Sprint 3 |
+| [MINUTES-018 — Cierre técnico del Sprint 3](https://github.com/Jeronimo0228/travel-OS/blob/main/documentation/ceremonies/MINUTES-018-Cierre-Tecnico-Sprint3.md) | 3 | Sesión de integración y salida a producción (10-nov) |
+| [MINUTES-019 — Sprint Review final con el PO](https://github.com/Jeronimo0228/travel-OS/blob/main/documentation/ceremonies/MINUTES-019-Sprint3-Review-Final.md) | 3 | Review con cliente (11-nov, se diligencia en la reunión) |
+| [MINUTES-020 — Retrospectiva final](https://github.com/Jeronimo0228/travel-OS/blob/main/documentation/ceremonies/MINUTES-020-Retro-Final.md) | 3 | Retrospectiva (se diligencia en la reunión) |
+
+**Evidencias gráficas:** fotos o capturas de cada reunión en [documentation/ceremonies/evidence](https://github.com/Jeronimo0228/travel-OS/tree/main/documentation/ceremonies/evidence).

@@ -21,21 +21,41 @@ Los milestones de GitHub cierran cada sprint y declaran el **estado del MVP** co
 - [x] Actas Kickoff + Planning (evidencias gráficas pendientes de carga)
 
 ### Sprint 1
-- [ ] API + Web bootstrapped
-- [ ] Auth + RBAC + tenancy
-- [ ] CRM leads/pipeline/tareas
-- [ ] CI verde en `main`
+- [x] API + Web bootstrapped
+- [x] Auth + RBAC + tenancy
+- [x] CRM leads/pipeline/tareas
+- [x] CI verde en `main`
 
 ### Sprint 2
-- [ ] Cotizador IA + PDF
-- [ ] Itinerarios
-- [ ] Knowledge base por agencia
+- [x] Cotizador IA + PDF
+- [x] Itinerarios
+- [x] Knowledge base por agencia
 
 ### Sprint 3
-- [ ] Portal viajero mínimo
-- [ ] Dashboard KPIs
-- [ ] Automatización follow-up
-- [ ] UAT piloto con PO
+- [x] Portal viajero mínimo
+- [x] Dashboard KPIs
+- [x] Automatización follow-up
+- [x] UAT piloto con PO
+
+### Cierre del Sprint 3 (milestone #5)
+- [x] HU-25 Asistente IA de solo lectura
+- [x] HU-26 Centro de Agentes
+- [x] HU-27 Llaves por agente y respaldo de proveedor
+- [x] HU-28 Seguridad DevSecOps
+- [x] HU-29 SEO, marca y documentos legales
+- [x] HU-30 Cotización por WhatsApp
+- [ ] UAT final con el PO (review del 11-nov)
+
+## Estado final de los milestones
+
+| # | Milestone | Estado | Historias |
+|---|---|---|---|
+| 1 | Sprint 0 — Definición del Producto | Cerrado | — |
+| 2 | Sprint 1 — Fundación + CRM núcleo | Cerrado | 11/11 |
+| 3 | Sprint 2 — Cotizador IA + Itinerarios | Cerrado | 8/8 |
+| 4 | Sprint 3 — Portal + Insights + Piloto | Cerrado | 5/5 |
+| 5 | Sprint 3 — Cierre y salida a producción | Cerrado al fusionar el PR #51 | 6/6 |
+| 6 | Sprint 4 (hipotético) — Evolución | Abierto (backlog futuro) | 0/8: HU-31 a HU-38 |
 
 ## Links
 

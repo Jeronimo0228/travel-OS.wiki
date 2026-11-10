@@ -1,4 +1,4 @@
-# Estrategia de pruebas automáticas (Sprint 2 y 3)
+# Pruebas automáticas
 
 CI (`.github/workflows/ci.yml`) corre en cada pull request: lint, pruebas unitarias de la API, pruebas e2e contra Postgres y Redis reales, build de la API, y lint, pruebas y build de la web. La rama `main` solo recibe merges con CI verde.
 
@@ -16,6 +16,36 @@ CI (`.github/workflows/ci.yml`) corre en cada pull request: lint, pruebas unitar
 | HU-22 KPIs | Unitaria + E2E | `metrics/operations.service.spec.ts`, `portal.e2e-spec.ts`, `apps/web/src/lib/metrics.test.ts` | Calcula ventas/conversión | Sin datos → ceros | Agregaciones |
 | HU-23 recordatorios | Unitaria | `tasks/*reminder*.spec.ts`, `apps/web/src/lib/reminders.test.ts` | Crea recordatorio vencido | No duplica; modo inline sin Redis | Automatización en segundo plano |
 | Auth y aislamiento (Sprint 1) | E2E | `test/e2e/auth.e2e-spec.ts`, `lead.e2e-spec.ts` | Registro/login/CRUD | Credenciales inválidas, cross-tenant | Base de seguridad |
+
+## Cierre del Sprint 3
+
+| Suite | Pruebas | Resultado (10-nov-2026) |
+|---|---|---|
+| API unitarias (Jest) | 88 | ✅ 88/88 |
+| API e2e contra PostgreSQL y Redis reales | 35 | ✅ 35/35 |
+| Web (Vitest) | 111 | ✅ 111/111 |
+| **Total en CI** | **234** | ✅ |
+| Agentes en producción (`scripts/agents-smoke.mjs`) | 10 | ✅ 10/10 |
+| Recorrido visual en producción (Chrome + iPhone WebKit, `scripts/ui-walkthrough.mjs`) | 7 pantallas × 2 | ✅ sin errores |
+
+| Funcionalidad nueva | Tipo | Archivo(s) | Happy path | Flujo alternativo |
+|---|---|---|---|---|
+| HU-25 asistente | Unitaria + en vivo | `assistant.service.spec.ts`, `apps/web/src/lib/assistant.test.ts`, `agents-smoke.mjs` | Responde con cifras del rol | Inyección de prompt, enlace externo rechazado, 400, 401 |
+| HU-27 llaves por agente | Unitaria | `ai.service.scaling.spec.ts` | Pool del agente y luego reserva | Enfriamiento compartido, respaldo OpenRouter, rotación Groq |
+| Límite de IA por usuario | Unitaria | `ai-rate-limit.guard.spec.ts` | 20/min permitidas | 429 y otra persona no afectada; ventana de 1 min |
+| HU-28 bloqueo de login | Unitaria | `auth.controller.spec.ts` | Login correcto | 11.º intento fallido → 429; otros errores no cuentan |
+| HU-30 cotización por WhatsApp | Unitaria | `quote-share.test.ts` | Texto con alternativas y totales | Sin IDs internos |
+| KPI del CRM | Unitaria | `crm-kpis.test.ts` | Activos, en cierre y conversión | Sin decididos → conversión vacía |
+| Estado de la IA | Unitaria | `ai-status.test.ts` | Salud del pool | Sin llaves / en respaldo |
+
+## Seguridad automática (DevSecOps)
+
+| Herramienta | Qué revisa | Cuándo |
+|---|---|---|
+| gitleaks | Secretos en todo el historial | Cada PR y push a `main` |
+| `pnpm audit --prod --audit-level high` | Dependencias vulnerables (SCA) | Cada PR, push y lunes |
+| CodeQL `security-extended` | Código TypeScript (SAST) | Cada PR, push y lunes |
+| Dependabot | Actualizaciones de dependencias | Semanal |
 
 ## Cobertura
 
